@@ -1,0 +1,9 @@
+VITE_HOME_ADDRESS="Lemmerstraat 18, Almere"
+VITE_WORK_ADDRESS="Admiraal Helfrichlaan 1, Utrecht"
+VITE_HOME_STATION="Almere Centrum"
+VITE_WORK_STATION="Utrecht Centraal"
+
+# Future integrations
+VITE_GOOGLE_CLIENT_ID=
+VITE_NS_API_KEY=
+VITE_WEATHER_API_KEY=
